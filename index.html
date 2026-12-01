@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokemon Packs</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+<header>
+<h1>Creature Card Binder</h1>
+</header>
+
+<main>
+  <section class="controls">
+    <div class="type-filter">
+    <label for = "typeSelector">Show Type:</label>
+    <select id="typeSelector">
+      <option value="all">All</option>
+      <option value="water">Water</option>
+      <option value="fire">Fire</option>
+      <option value="electric">Electric</option>
+      <option value="steel">Steel</option>
+      
+    </select>
+    </div>
+  <div class="binder-buttons">
+    <button id="randomPack">Open a Pack</button>
+    <button id="clearBinder">Clear Binder</button>
+  </div>
+
+  </section>
+
+  <section class="card-section">
+  <h2>All Cards</h2>
+
+  <p id="cardTotal"></p>
+
+  <div id="cardContainer" class="card-container"></div>
+  </section>
+
+  <section class="binder-section">
+    <h2>My Binder</h2>
+    <p id="binderTotal"></p>
+    <div id="binderContainer" class="binder-container"></div>
+  </section>
+
+
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>
